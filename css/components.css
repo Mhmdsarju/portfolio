@@ -73,7 +73,7 @@
 }
 
 .find-title {
-  font-family: "Playfair Display", serif;
+  font-family: "OldNewspaper Types", "IM Fell English", Georgia, serif;
   font-size: clamp(0.65rem, 0.85vw, 0.95rem);
   font-weight: 700;
   color: var(--warm-white);
@@ -201,7 +201,7 @@
 }
 
 .masthead-title {
-  font-family: "Playfair Display", serif;
+  font-family: "OldNewspaper Types", "IM Fell English", Georgia, serif;
   font-size: clamp(0.55rem, 0.68vw, 0.8rem);
   font-weight: 700;
   letter-spacing: 0.2em;
@@ -259,7 +259,7 @@
 }
 
 .drop-cap::first-letter {
-  font-family: "Playfair Display", serif;
+  font-family: "OldNewspaper Types", "IM Fell English", Georgia, serif;
   font-size: clamp(2.1rem, 2.8vw, 3.1rem);
   font-weight: 900;
   float: left;
@@ -356,7 +356,7 @@
 }
 
 .project-title {
-  font-family: "Playfair Display", serif;
+  font-family: "OldNewspaper Types", "IM Fell English", Georgia, serif;
   font-size: clamp(1.02rem, 1.3vw, 1.4rem);
   font-weight: 700;
   color: var(--brown);
@@ -370,7 +370,7 @@
 }
 
 .project-desc {
-  font-family: "Libre Baskerville", serif;
+  font-family: "OldNewspaper Types", "IM Fell English", Georgia, serif;
   font-size: clamp(0.7rem, 0.85vw, 0.98rem);
   line-height: 1.5;
   color: var(--muted);
@@ -429,7 +429,7 @@
 }
 
 .connect-btn {
-  font-family: "Playfair Display", serif;
+  font-family: "OldNewspaper Types", "IM Fell English", Georgia, serif;
   font-style: italic;
   font-size: clamp(0.68rem, 0.82vw, 0.95rem);
   background: transparent;

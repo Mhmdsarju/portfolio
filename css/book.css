@@ -18,13 +18,13 @@
 .contents-menu a[aria-current=page],.chapter-index a[aria-current=page] { font-weight: bold; text-decoration: underline; }
 .chapter-index { margin: 28px 0; font-size: .88rem; color: var(--tan); position: relative; z-index: 1; }
 .chapter-index a span,.contents-menu a span { margin-right: 10px; font-family: 'Special Elite',monospace; }
-.chapter-title { font: 900 clamp(2.6rem,5vw,5rem)/1.02 'Playfair Display',Georgia,serif; color: var(--warm-white); max-width: 10ch; }
+.chapter-title { font: 900 clamp(2.6rem,5vw,5rem)/1.02 'OldNewspaper Types','IM Fell English',Georgia,serif; color: var(--warm-white); max-width: 10ch; }
 .chapter-kicker { font: .78rem 'Special Elite',monospace; color: var(--tan); margin-bottom: 12px; }
 .chapter-paper { justify-content: flex-start; gap: 0; }
-.paper-title { font: 700 clamp(1.8rem,3vw,3rem)/1.15 'Playfair Display',Georgia,serif; color: var(--brown); }
+.paper-title { font: 700 clamp(1.8rem,3vw,3rem)/1.15 'OldNewspaper Types','IM Fell English',Georgia,serif; color: var(--brown); }
 .paper-intro { color: var(--muted); font-style: italic; margin: 10px 0 20px; font-size: .9rem; }
 .journal-entry { border-top: 1px dashed #b8860b66; padding: 16px 0; }
-.journal-entry h3 { font: 700 1.2rem 'Playfair Display',Georgia,serif; color: var(--brown); margin-bottom: 7px; }
+.journal-entry h3 { font: 700 1.2rem 'OldNewspaper Types','IM Fell English',Georgia,serif; color: var(--brown); margin-bottom: 7px; }
 .journal-entry p { font-size: clamp(.85rem,1.05vw,1rem); line-height: 1.7; color: var(--brown); }
 .journal-entry a { color: var(--rust); text-underline-offset: 3px; }
 .chapter-folio { display:flex; justify-content:space-between; margin-top:auto; padding-top:20px; color:var(--muted); font: .75rem 'Special Elite',monospace; }
@@ -66,8 +66,8 @@ body:not(.book-ready) .spread { min-height:100dvh; height:auto; }
 .quick-chapters,.closing-links { display:flex; flex-wrap:wrap; gap:6px; }
 .quick-chapters a,.closing-links a { border:1px solid var(--tan); padding:7px 9px; color:var(--rust); text-decoration:none; font-size:.76rem; }
 .quick-chapters span { margin-right:6px; color:var(--muted); }
-.closing-quote { font:italic 700 clamp(1.4rem,2.4vw,2.5rem)/1.25 'Playfair Display',serif; color:var(--rust); border-left:3px solid var(--tan); padding:8px 12px; margin:8px 0; }
-.signature { font:italic 1.5rem 'Playfair Display',serif; margin:16px 0; color:var(--brown); }
+.closing-quote { font:italic 700 clamp(1.4rem,2.4vw,2.5rem)/1.25 'OldNewspaper Types','IM Fell English',Georgia,serif; color:var(--rust); border-left:3px solid var(--tan); padding:8px 12px; margin:8px 0; }
+.signature { font:italic 1.5rem 'OldNewspaper Types','IM Fell English',Georgia,serif; margin:16px 0; color:var(--brown); }
 .signature span { display:block; font:.65rem 'Special Elite',monospace; margin-top:5px; }
 @media(pointer:fine) { body,a,button,summary,.find-row,.connect-btn,.book-nav a,.book-nav summary { cursor:url('../assets/pencil.svg') 3 25,auto; } }
 .book-nav a,.book-nav summary { user-select:none; }

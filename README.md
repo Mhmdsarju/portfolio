@@ -20,4 +20,5 @@ Both panels use the supplied `assets/parchment.webp` texture, without a book cov
 The selected OldNewspaper Types font is not bundled: download was unavailable. Place a licensed WOFF2 or TTF in assets as oldnewspaper-types.woff2 or oldnewspaper-types.ttf. Until then the site uses IM Fell English (online) or Georgia (offline). Subtle SVG ink wear applies to large headings only.
 
 ## V12 reading refinement
-Hidden scrollbars (wheel, touch and keyboard scrolling retained); descriptions 16–18px, labels 14–16px, with consistent line spacing. Existing font fallback remains until the selected font is supplied.
+Hidden scrollbars (wheel, touch and keyboard scrolling retained); descriptions 16–18px, labels 14–16px, with consistent line spacing. Existing font fallback remains until the selected font is supplied..
+
